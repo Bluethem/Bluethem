@@ -1,16 +1,19 @@
-## Hi there 👋
+<h1 align="center">Hi there 大衛 👋</h1>
 
-<!--
-**Bluethem/Bluethem** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" alt="coding gif"/>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  Mi nombre es David Luza soy estudiante de Ingeniería de Software @ <b>FIIS-UNI</b> · Perú 🇵🇪<br/>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Stack
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=git,docker,c,python,linux,cpp,rust,cs,postgres,vim" />
+  </a>
+</p>
