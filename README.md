@@ -1,11 +1,12 @@
-<h1 align="center">Hi there 大衛 👋</h1>
+<h1 align="center">To the moon 🌙 — David Luza 大衛</h1>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" alt="coding gif"/>
+  <img src="./sword.gif" width="500" alt="coding gif"/>
 </p>
 
 <p align="center">
-  Mi nombre es David Luza soy estudiante de Ingeniería de Software @ <b>FIIS-UNI</b> · Perú 🇵🇪<br/>
+  I'm a fullstack developer and Software Engineering student @ <b>FIIS-UNI</b> · Perú 🇵🇪<br/>
+  I'm interested in development and building solutions, Linux enthusiast
 </p>
 
 ---
